@@ -1,26 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">DataForge — dataset-generator</title><desc id="desc">The repository's six-stage pipeline transforms a prompt through review, scenario and dataset generation, deduplication, and assembly into ShareGPT-format data.</desc>
-<rect width="1200" height="300" rx="14" fill="#101d31"/>
-<path d="M0 0H1200V95H0Z" fill="#173653"/>
-<text x="25" y="62" font-family="sans-serif" font-size="49" font-weight="bold" fill="#f1f6ff">DataForge</text>
-<text x="282" y="60" font-family="monospace" font-size="20" fill="#a5d4ee">/ dataset-generator</text>
-<text x="1173" y="60" text-anchor="end" font-family="sans-serif" font-size="20" fill="#f1f6ff">From prompt to ShareGPT data</text>
-<path d="M0 108H1200" stroke="#70b8ea" stroke-width="2"/>
-<g font-family="sans-serif" text-anchor="middle">
-<g transform="translate(25 119)"><path d="M0 0H176L191 35 176 70H0L14 35Z" fill="#254d71"/><text x="95" y="24" font-size="14" fill="#addbf4">01</text><text x="95" y="47" font-size="16" font-weight="bold" fill="#fff">Prompt expansion</text></g>
-<g transform="translate(217 119)"><path d="M0 0H176L191 35 176 70H0L14 35Z" fill="#365b84"/><text x="95" y="24" font-size="14" fill="#addbf4">02</text><text x="95" y="47" font-size="16" font-weight="bold" fill="#fff">Manager review</text></g>
-<g transform="translate(409 119)"><path d="M0 0H176L191 35 176 70H0L14 35Z" fill="#4a5f91"/><text x="95" y="24" font-size="14" fill="#c6d5ff">03</text><text x="95" y="47" font-size="16" font-weight="bold" fill="#fff">Scenario generation</text></g>
-<g transform="translate(601 119)"><path d="M0 0H176L191 35 176 70H0L14 35Z" fill="#5b528c"/><text x="95" y="24" font-size="14" fill="#ded1ff">04</text><text x="95" y="47" font-size="16" font-weight="bold" fill="#fff">Dataset generation</text></g>
-<g transform="translate(793 119)"><path d="M0 0H176L191 35 176 70H0L14 35Z" fill="#64557d"/><text x="95" y="24" font-size="14" fill="#efdfff">05</text><text x="95" y="47" font-size="16" font-weight="bold" fill="#fff">Deduplication</text></g>
-<g transform="translate(985 119)"><path d="M0 0H176L191 35 176 70H0L14 35Z" fill="#276b73"/><text x="95" y="24" font-size="14" fill="#abf2de">06</text><text x="95" y="47" font-size="16" font-weight="bold" fill="#fff">Assembly</text></g>
+<title id="title">DataForge — dataset-generator</title><desc id="desc">A mosaic of green Q and A tiles assembles into one dimensional dataset cube, evoking structured fine-tuning examples.</desc>
+<defs><linearGradient id="top" x2="1" y2="1"><stop stop-color="#b3ffdb"/><stop offset="1" stop-color="#23c88d"/></linearGradient><linearGradient id="front" x2="0" y2="1"><stop stop-color="#168665"/><stop offset="1" stop-color="#073d33"/></linearGradient><linearGradient id="side" x2="1" y2="1"><stop stop-color="#2ebf89"/><stop offset="1" stop-color="#0b7256"/></linearGradient><radialGradient id="blur"><stop stop-color="#00ff99" stop-opacity=".23"/><stop offset="1" stop-color="#00ff99" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="300" rx="16" fill="#101917"/>
+<ellipse cx="850" cy="155" rx="365" ry="215" fill="url(#blur)"/>
+<g transform="translate(913 142) scale(.9)">
+<ellipse cy="144" rx="192" ry="25" fill="#03120e" opacity=".74"/>
+<path d="M-145-63 0-142 145-63 0 15Z" fill="url(#top)" stroke="#b8ffe0" stroke-width="2"/>
+<path d="M-145-63V74L0 153V15Z" fill="url(#front)" stroke="#51af8b" stroke-width="2"/>
+<path d="M0 15 145-63V74L0 153Z" fill="url(#side)" stroke="#7af2be" stroke-width="2"/>
+<g fill="none" stroke="#07573f" stroke-width="2" stroke-opacity=".7"><path d="M-97-89 48-11M-48-116 97-37M-97-37 48-116M-48-11 97-89M-97-37V100M-48-11V126M-145-17 0 61M-145 29 0 107M48-11V126M97-37V100M0 61 145-17M0 107 145 29"/></g>
+<path d="M-96-89-48-116 0-90-48-63Z" fill="#e7fff4" opacity=".88"/><path d="M0-37 48-63 97-37 48-11Z" fill="#d4ffe9" opacity=".86"/><path d="M-145-17-97 9V54L-145 29Z" fill="#88e5bc"/><path d="M48 35 97 9V54L48 80Z" fill="#83eab9"/>
+<g fill="#073b2b" font-family="monospace" font-weight="bold" text-anchor="middle" font-size="21"><text x="-48" y="-84">Q</text><text x="48" y="-30">A</text></g>
+<g fill="#d5fff0" font-family="monospace" font-size="19" font-weight="bold"><text x="-83" y="48">Q</text><text x="-38" y="72">A</text><text x="56" y="61">A</text><text x="101" y="35">Q</text></g>
 </g>
-<g font-family="monospace" font-size="15">
-<rect x="28" y="205" width="328" height="70" rx="7" fill="#0a1625" stroke="#41698b"/>
-<text x="43" y="228" fill="#82c6eb">PROMPT</text><text x="43" y="253" fill="#e5f0ff">"Explain basic programming"</text>
-<path d="M365 240H407L398 232M407 240 398 248" stroke="#82c6eb" stroke-width="2" fill="none"/>
-<rect x="420" y="205" width="336" height="70" rx="7" fill="#0a1625" stroke="#41698b"/>
-<text x="435" y="228" fill="#b7a8e8">SCENARIOS / Q+A</text><text x="435" y="253" fill="#e5f0ff">loops • functions • arrays</text>
-<path d="M765 240H807L798 232M807 240 798 248" stroke="#82c6eb" stroke-width="2" fill="none"/>
-<rect x="820" y="205" width="353" height="70" rx="7" fill="#0a1625" stroke="#41698b"/>
-<text x="835" y="228" fill="#a1f1d9">SHAREGPT FORMAT</text><text x="835" y="253" fill="#e5f0ff">{ "conversations": [...] }</text>
-</g></svg>
+<g fill="#62d8a8" stroke="#cbffe6" stroke-width="1"><path d="M700 57 737 37 774 57 737 77Z"/><path d="M671 169 697 155 723 169 697 183Z" opacity=".78"/><path d="M1073 38 1101 23 1129 38 1101 53Z" opacity=".75"/><path d="M1090 212 1124 193 1158 212 1124 231Z" opacity=".46"/></g>
+<text x="53" y="144" font-family="Arial,Helvetica,sans-serif" font-size="97" font-weight="bold" letter-spacing="-6" fill="#effff6">Data<tspan fill="#63efb1">Forge</tspan></text>
+<text x="61" y="193" font-family="monospace" font-size="29" fill="#99bbaa">dataset-generator</text>
+<text x="61" y="236" font-family="sans-serif" font-size="23" fill="#c2d7cc">Shape prompts into training data.</text>
+</svg>
