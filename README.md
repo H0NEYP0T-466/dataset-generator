@@ -1,4 +1,6 @@
-<h1>dataset-generator</h1>
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="dataset-generator — Prompts to structured fine-tuning data">
+</h1>
 <p>
   <strong><strong>Generates LLM fine-tuning datasets with real-time pipeline tracking</strong></strong>
 </p>
