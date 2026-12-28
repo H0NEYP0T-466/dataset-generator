@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">DataForge — dataset-generator</title><desc id="desc">A mosaic of green Q and A tiles assembles into one dimensional dataset cube, evoking structured fine-tuning examples.</desc>
-<defs><linearGradient id="top" x2="1" y2="1"><stop stop-color="#b3ffdb"/><stop offset="1" stop-color="#23c88d"/></linearGradient><linearGradient id="front" x2="0" y2="1"><stop stop-color="#168665"/><stop offset="1" stop-color="#073d33"/></linearGradient><linearGradient id="side" x2="1" y2="1"><stop stop-color="#2ebf89"/><stop offset="1" stop-color="#0b7256"/></linearGradient><radialGradient id="blur"><stop stop-color="#00ff99" stop-opacity=".23"/><stop offset="1" stop-color="#00ff99" stop-opacity="0"/></radialGradient></defs>
-<rect width="1200" height="300" rx="16" fill="#101917"/>
-<ellipse cx="850" cy="155" rx="365" ry="215" fill="url(#blur)"/>
-<g transform="translate(913 142) scale(.9)">
-<ellipse cy="144" rx="192" ry="25" fill="#03120e" opacity=".74"/>
-<path d="M-145-63 0-142 145-63 0 15Z" fill="url(#top)" stroke="#b8ffe0" stroke-width="2"/>
-<path d="M-145-63V74L0 153V15Z" fill="url(#front)" stroke="#51af8b" stroke-width="2"/>
-<path d="M0 15 145-63V74L0 153Z" fill="url(#side)" stroke="#7af2be" stroke-width="2"/>
-<g fill="none" stroke="#07573f" stroke-width="2" stroke-opacity=".7"><path d="M-97-89 48-11M-48-116 97-37M-97-37 48-116M-48-11 97-89M-97-37V100M-48-11V126M-145-17 0 61M-145 29 0 107M48-11V126M97-37V100M0 61 145-17M0 107 145 29"/></g>
-<path d="M-96-89-48-116 0-90-48-63Z" fill="#e7fff4" opacity=".88"/><path d="M0-37 48-63 97-37 48-11Z" fill="#d4ffe9" opacity=".86"/><path d="M-145-17-97 9V54L-145 29Z" fill="#88e5bc"/><path d="M48 35 97 9V54L48 80Z" fill="#83eab9"/>
-<g fill="#073b2b" font-family="monospace" font-weight="bold" text-anchor="middle" font-size="21"><text x="-48" y="-84">Q</text><text x="48" y="-30">A</text></g>
-<g fill="#d5fff0" font-family="monospace" font-size="19" font-weight="bold"><text x="-83" y="48">Q</text><text x="-38" y="72">A</text><text x="56" y="61">A</text><text x="101" y="35">Q</text></g>
-</g>
-<g fill="#62d8a8" stroke="#cbffe6" stroke-width="1"><path d="M700 57 737 37 774 57 737 77Z"/><path d="M671 169 697 155 723 169 697 183Z" opacity=".78"/><path d="M1073 38 1101 23 1129 38 1101 53Z" opacity=".75"/><path d="M1090 212 1124 193 1158 212 1124 231Z" opacity=".46"/></g>
-<text x="53" y="144" font-family="Arial,Helvetica,sans-serif" font-size="97" font-weight="bold" letter-spacing="-6" fill="#effff6">Data<tspan fill="#63efb1">Forge</tspan></text>
-<text x="61" y="193" font-family="monospace" font-size="29" fill="#99bbaa">dataset-generator</text>
-<text x="61" y="236" font-family="sans-serif" font-size="23" fill="#c2d7cc">Shape prompts into training data.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">dataset-generator</title>
+  <desc id="d">A prompt expands into three structured JSONL records for fine-tuning.</desc>
+  <path fill="#152b30" d="M0 0h1200v300H0z"/>
+  <text x="43" y="143" font-family="Arial, sans-serif" font-size="73" letter-spacing="-3" font-weight="bold" fill="#e5fff2">dataset-generator</text>
+  <text x="48" y="202" font-family="monospace" font-size="28" fill="#74e8bd">Prompt to fine-tuning data</text>
+  <path stroke="#7ca8a1" stroke-width="4" fill="none" d="M768 150h80m-44 0V68h44m-44 82v82h44"/>
+  <rect x="660" y="104" width="110" height="92" rx="12" fill="#a7f7c5"/>
+  <path d="M683 129l23 21-23 21M717 170h31" fill="none" stroke="#152b30" stroke-width="7"/>
+  <g fill="#253f41" stroke="#7ca8a1" stroke-width="2">
+    <rect x="848" y="36" width="297" height="64" rx="9"/>
+    <rect x="848" y="118" width="297" height="64" rx="9"/>
+    <rect x="848" y="200" width="297" height="64" rx="9"/>
+  </g>
+  <g font-family="monospace" font-size="29" fill="#ffce87" text-anchor="middle">
+    <text x="996" y="78">{"id": "001"}</text>
+    <text x="996" y="160">{"id": "002"}</text>
+    <text x="996" y="242">{"id": "003"}</text>
+  </g>
 </svg>
